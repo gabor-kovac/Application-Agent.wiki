@@ -1,3 +1,3 @@
-Compatible version: 0.0.2
+Compatible version: 0.0.3
 
 Welcome to the Application-Agent wiki!
