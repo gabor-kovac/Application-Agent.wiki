@@ -1,3 +1,3 @@
-Compatible version: 2.5.1
+Compatible version: 2.4.1
 
 Welcome to the Application-Agent wiki!
