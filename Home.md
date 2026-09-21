@@ -1,6 +1,6 @@
 Compatible version: 3.0.0
 
-Welcome to the Application-Agent wiki!
+Welcome to the Application-Agent wiki! 
 
 ## Launching the application
 
